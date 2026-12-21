@@ -10,8 +10,20 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
-Add code here
+
+```python
+x = ('m', 'n', 'p', 3, 8, 12)
+print('n' in x)
+print(8 in x)
+```
 
 ## Output
 
+```text
+True
+True
+```
+
 ## Result
+
+The in operator confirms the presence of both values.

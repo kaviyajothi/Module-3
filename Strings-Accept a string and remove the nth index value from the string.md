@@ -15,8 +15,38 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
-Add Code Here
+
+```python
+def remove(text):
+    n = int(input("Enter index: "))
+    if n < 0 or n >= len(text):
+        return "Index out of range"
+    a = ""
+    for i, char in enumerate(text):
+        if i != n:
+            a += char
+    return a
+
+text = input("Enter a word: ")
+print(remove(text))
+```
 
 ## Output
 
+```text
+Enter a word: science
+Enter index: 2
+scence
+```
+
+Additional test:
+
+```text
+Enter a word: abc
+Enter index: 9
+Index out of range
+```
+
 ## Result
+
+The zero-based position is skipped while copying the remaining characters.
